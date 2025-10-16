@@ -1,0 +1,73 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Helvetica, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  width: 100%;
+  background-color: #121212;
+}
+
+.main-container .hero-section {
+  display: grid;
+  grid-template-rows: repeat(2, 1fr);
+  padding: 1rem;
+}
+.main-container .hero-section .hero-image {
+  width: 100%;
+}
+.main-container .hero-section .hero-image img {
+  width: 100%;
+  aspect-ratio: 1/1;
+  border-radius: 1rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.main-container .hero-section .hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 3rem;
+  text-transform: uppercase;
+  background-color: #2A2A2A;
+  border-radius: 1rem;
+  color: white;
+  padding: 2rem;
+}
+.main-container .hero-section .hero-content .text {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 1rem;
+}
+.main-container .hero-section .hero-content .text h1 {
+  font-size: 2.3em;
+  font-weight: 100;
+}
+.main-container .hero-section .hero-content .text p {
+  text-transform: initial;
+  font-size: 1.2em;
+  line-height: 1.5;
+}
+.main-container .hero-section .hero-content .text span {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+.main-container .hero-section .hero-content .text span i {
+  background-color: #292929;
+  border: 1px solid white;
+  padding: 0.5rem;
+  border-radius: 50%;
+}
+.main-container .hero-section .hero-content .text span a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: white;
+}/*# sourceMappingURL=style.css.map */

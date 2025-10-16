@@ -1,0 +1,127 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Helvetica, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+        Arial, sans-serif;
+    width: 100%;
+    background-color: #121212;
+}
+
+@mixin display-flex($direction: column, $align: start, $justify: start, $gap: 0) {
+    display: flex;
+    flex-direction: $direction;
+    align-items: $align;
+    justify-content: $justify;
+    gap: $gap;
+}
+
+// .header {
+//     padding: 1rem 3rem;
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+
+//     .logo {
+//         color: white;
+//         font-weight: 100;
+//     }
+
+//     .navbar {
+//         display: flex;
+//         align-items: center;
+//         gap: 1rem;
+
+//         .nav-actions {
+//             display: flex;
+//             align-items: center;
+//             gap: 1rem;
+//         }
+//     }
+
+//     a {
+//         text-decoration: none;
+//         text-transform: uppercase;
+//         color: rgb(255, 255, 255);
+//         padding: 1rem 1.3rem;
+//         font-size: .9em;
+//         border-radius: .3rem;
+//         background-color: #1E1E1E;
+
+//         &:hover {
+//             background-color: #2a2a2a;
+//         }
+//     }
+
+// }
+
+.main-container {
+    .hero-section {
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+        padding: 1rem;
+
+        .hero-image {
+            width: 100%;
+
+            img {
+                width: 100%;
+                aspect-ratio: 1/1;
+                border-radius: 1rem;
+                object-fit: cover;
+            }
+        }
+
+        .hero-content {
+            @include display-flex($gap:3rem);
+            text-transform: uppercase;
+            background-color: #2A2A2A;
+            border-radius: 1rem;
+            color: white;
+            padding: 2rem;
+
+            .text {
+                @include display-flex($gap: 1rem);
+
+                h1 {
+
+                    font-size: 2.3em;
+                    font-weight: 100;
+                }
+
+                p {
+
+                    text-transform: initial;
+
+                    font-size: 1.2em;
+                    line-height: 1.5;
+                }
+
+                span {
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 1rem;
+
+                    i {
+                        background-color: #292929;
+                        border: 1px solid white;
+                        padding: .5rem;
+                        border-radius: 50%;
+                    }
+
+                    a {
+                        text-decoration: none;
+                        text-transform: uppercase;
+                        color: white;
+                    }
+
+                }
+            }
+        }
+    }
+}
